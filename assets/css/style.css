@@ -1,0 +1,22 @@
+/* Sidebar Fixe */
+.sidebar { width: 250px; height: 100vh; position: fixed; background: #2c3e50; }
+main { margin-left: 250px; padding: 20px; }
+
+/* Images Galerie */
+.card-img-top { border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; }
+.card { transition: 0.3s; }
+.card:hover { transform: scale(1.05); }
+
+/* Calendrier */
+#calendar { background: white; border-radius: 1rem; padding: 20px; }
+.banner-brand {
+    height: 250px;
+    background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+    background-size: cover;
+    background-position: center;
+    border-left: 10px solid #f1c40f; /* Signature visuelle Omega */
+}
+
+.banner-brand h1 {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
